@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DukaanMitra AI | Shopkeeper Admin</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">D</span><span>DukaanMitra <b>AI</b></span></a>
+<nav><a href="index.html">Customer Store</a><a class="active" href="admin.html">Shopkeeper Admin</a></nav><span class="pill">Owner workspace · Demo</span></header>
+<main class="wrap admin-wrap">
+<section class="admin-title"><div><p class="eyebrow">SHOPKEEPER WORKSPACE</p><h1>Your shop, made simpler.</h1><p class="lead">A separate control panel for managing products and exploring AI marketing ideas.</p></div><div class="owner-chip">● Demo owner</div></section>
+<section class="stats"><article><small>Products</small><strong id="productCount">4</strong><span>In demo catalogue</span></article><article><small>Demo orders</small><strong>12</strong><span>Sample data only</span></article><article><small>Campaign ideas</small><strong>3</strong><span>Suggested for review</span></article></section>
+<section class="admin-grid">
+<div class="panel"><div class="panel-head"><div><p class="eyebrow">INVENTORY</p><h2>Manage products</h2></div><button id="addProduct">+ Add product</button></div>
+<div class="table-wrap"><table><thead><tr><th>Product</th><th>Category</th><th>Price</th><th>Stock</th></tr></thead><tbody id="inventory"></tbody></table></div>
+<p class="hint">Demo only: product changes are stored in this browser session.</p></div>
+<div class="panel marketing"><p class="eyebrow">AI MARKETING DOCTOR</p><h2>Campaign suggestion</h2><p class="muted">Example recommendation based on a shop's catalogue and local context.</p>
+<div class="suggestion"><span class="tag">SEASONAL IDEA</span><h3>Back-to-college stationery bundle</h3><p>Bundle notebooks and pens for students preparing for a new academic term. Confirm stock and choose your own offer before publishing.</p><small>Why this suggestion? The catalogue includes notebooks and pens.</small></div>
+<button id="newIdea" class="full">Generate another demo idea</button><p id="ideaNote" class="hint" aria-live="polite">Suggestions are illustrative, not live AI output.</p></div>
+</section>
+<section class="panel"><p class="eyebrow">ORDER MANAGEMENT</p><h2>Recent demo orders</h2><div class="order"><b>#DM-1024</b><span>2 × Notebook</span><span class="status">Preparing</span></div><div class="order"><b>#DM-1023</b><span>1 × Black T-shirt</span><span class="status done">Delivered</span></div></section>
+<footer>© 2026 DukaanMitra AI · Separate shopkeeper admin demo</footer>
+</main><script src="app.js"></script></body></html>

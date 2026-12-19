@@ -1,0 +1,6 @@
+{
+  "team_id": "REPLACE_WITH_YOUR_OFFICIAL_TEAM_ID",
+  "install_command": "",
+  "build_command": "",
+  "run_command": "python -m http.server 8000"
+}
